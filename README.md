@@ -176,10 +176,10 @@ Uma visão do que venho construindo e explorando no GitHub.
 
 | Projeto | Linguagem principal | Último push (UTC) |
 | :--- | :--- | :--- |
+| [marmitagestor ↗](https://github.com/otaviorodriguess/marmitagestor) | JavaScript | 16/12/2026 |
+| [estudio-ipe ↗](https://github.com/otaviorodriguess/estudio-ipe) | TypeScript | 16/12/2026 |
 | [belahora ↗](https://github.com/otaviorodriguess/belahora) | TypeScript | 27/10/2026 |
 | [otaviorodriguess.github.io ↗](https://github.com/otaviorodriguess/otaviorodriguess.github.io) | JavaScript | 29/09/2026 |
-| [privacy-score-api ↗](https://github.com/otaviorodriguess/privacy-score-api) | Java | 30/07/2026 |
-| [skill-map ↗](https://github.com/otaviorodriguess/skill-map) | Python | 26/07/2026 |
 
 </details>
 
